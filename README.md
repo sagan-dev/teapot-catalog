@@ -21,7 +21,7 @@ v2/specs/<key>/<version>/openapi.json   the full specs (built), also openapi.yam
 
 The built files live on `main` next to the recipes, so the repo itself is the source and
 the list URL is a plain raw GitHub URL. A GitHub Action (`.github/workflows/build.yml`)
-rebuilds on every push and daily, and commits `v2/` only when something changed; `updated`
+rebuilds on every push and weekly (Mondays), and commits `v2/` only when something changed; `updated`
 in the list moves only when a spec's content does. One branch keeps recipes and output
 reviewable in the same commit and needs no orphan-branch bookkeeping.
 
