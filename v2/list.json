@@ -1,0 +1,719 @@
+{
+  "cidaas.com": {
+    "added": "2026-12-19T15:03:15.809Z",
+    "preferred": "latest",
+    "versions": {
+      "latest": {
+        "added": "2026-12-19T15:03:15.809Z",
+        "info": {
+          "title": "cidaas API",
+          "description": "The public APIs of cidaas, the Cloud Customer Identity & Access Management platform:\nauthentication and OAuth2/OpenID Connect, users, groups and roles, verification and\nMFA, consent, apps, hosted pages, webhooks, policies and more.\n\nEvery service is called on your cidaas instance (`https://{host}`, e.g.\n`your-tenant.cidaas.de` or `your-tenant.cidaas.eu`). Full docs: https://docs.cidaas.com\n\nMerged by teapot-catalog from the per-service OpenAPI files published on docs.cidaas.com. These are cidaas's documentation, redistributed for convenience and removed on request.",
+          "contact": {
+            "name": "cidaas",
+            "url": "https://www.cidaas.com/contact"
+          },
+          "license": {
+            "name": "Proprietary License",
+            "url": "https://www.cidaas.com/terms-of-use/"
+          },
+          "x-logo": {
+            "url": "https://www.cidaas.com/wp-content/uploads/2020/06/cidaas-logo.svg"
+          },
+          "version": "latest",
+          "x-providerName": "cidaas.com",
+          "x-apisguru-categories": [
+            "security"
+          ],
+          "x-origin": [
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/authentication.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/wellknown.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/users.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/user-setup.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/groupNroles.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/group-mgmt.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/verification.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/verification-options.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/password-management.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/consent-management.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/identity-provider.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/hpgroup.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/notifications.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/localization.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/fieldSettings.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/public-service.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/activitystreams.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/reports.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/webhooks.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/scim-v2.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/user-scheduling.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/user-migration.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/deviceBoundLogout.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/device-categories.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/fds.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/guest-login.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/pass.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/trusted-issuers.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/app-settings.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/v4/app-configuration.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/v4/app-management-policies.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/v4/dcr-policy.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/v4/dynamic-client-registration.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/v4/initial-access-tokens.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/ouauthtemplates-mgmt.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/policy-management.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/policy-decision.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/rebac.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/recertification.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/id-validation-srv.yaml"
+            }
+          ]
+        },
+        "externalDocs": {
+          "description": "cidaas developer documentation",
+          "url": "https://docs.cidaas.com"
+        },
+        "updated": "2026-12-19T15:05:37.894Z",
+        "swaggerUrl": "https://raw.githubusercontent.com/sagan-dev/teapot-catalog/main/v2/specs/cidaas.com/latest/openapi.json",
+        "swaggerYamlUrl": "https://raw.githubusercontent.com/sagan-dev/teapot-catalog/main/v2/specs/cidaas.com/latest/openapi.yaml",
+        "openapiVer": "3.2.0"
+      }
+    }
+  },
+  "cidaas.de": {
+    "added": "2026-12-19T15:03:15.809Z",
+    "preferred": "latest",
+    "versions": {
+      "latest": {
+        "added": "2026-12-19T15:03:15.809Z",
+        "info": {
+          "title": "cidaas API",
+          "description": "The public APIs of cidaas, the Cloud Customer Identity & Access Management platform:\nauthentication and OAuth2/OpenID Connect, users, groups and roles, verification and\nMFA, consent, apps, hosted pages, webhooks, policies and more.\n\nEvery service is called on your cidaas instance (`https://{host}`, e.g.\n`your-tenant.cidaas.de` or `your-tenant.cidaas.eu`). Full docs: https://docs.cidaas.com\n\nMerged by teapot-catalog from the per-service OpenAPI files published on docs.cidaas.com. These are cidaas's documentation, redistributed for convenience and removed on request.",
+          "contact": {
+            "name": "cidaas",
+            "url": "https://www.cidaas.com/contact"
+          },
+          "license": {
+            "name": "Proprietary License",
+            "url": "https://www.cidaas.com/terms-of-use/"
+          },
+          "x-logo": {
+            "url": "https://www.cidaas.com/wp-content/uploads/2020/06/cidaas-logo.svg"
+          },
+          "version": "latest",
+          "x-providerName": "cidaas.com",
+          "x-apisguru-categories": [
+            "security"
+          ],
+          "x-origin": [
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/authentication.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/wellknown.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/users.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/user-setup.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/groupNroles.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/group-mgmt.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/verification.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/verification-options.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/password-management.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/consent-management.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/identity-provider.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/hpgroup.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/notifications.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/localization.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/fieldSettings.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/public-service.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/activitystreams.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/reports.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/webhooks.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/scim-v2.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/user-scheduling.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/user-migration.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/deviceBoundLogout.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/device-categories.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/fds.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/guest-login.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/pass.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/trusted-issuers.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/app-settings.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/v4/app-configuration.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/v4/app-management-policies.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/v4/dcr-policy.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/v4/dynamic-client-registration.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/v4/initial-access-tokens.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/ouauthtemplates-mgmt.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/policy-management.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/policy-decision.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/rebac.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/recertification.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/id-validation-srv.yaml"
+            }
+          ]
+        },
+        "externalDocs": {
+          "description": "cidaas developer documentation",
+          "url": "https://docs.cidaas.com"
+        },
+        "updated": "2026-12-19T15:05:37.894Z",
+        "swaggerUrl": "https://raw.githubusercontent.com/sagan-dev/teapot-catalog/main/v2/specs/cidaas.com/latest/openapi.json",
+        "swaggerYamlUrl": "https://raw.githubusercontent.com/sagan-dev/teapot-catalog/main/v2/specs/cidaas.com/latest/openapi.yaml",
+        "openapiVer": "3.2.0"
+      }
+    }
+  },
+  "cidaas.eu": {
+    "added": "2026-12-19T15:03:15.809Z",
+    "preferred": "latest",
+    "versions": {
+      "latest": {
+        "added": "2026-12-19T15:03:15.809Z",
+        "info": {
+          "title": "cidaas API",
+          "description": "The public APIs of cidaas, the Cloud Customer Identity & Access Management platform:\nauthentication and OAuth2/OpenID Connect, users, groups and roles, verification and\nMFA, consent, apps, hosted pages, webhooks, policies and more.\n\nEvery service is called on your cidaas instance (`https://{host}`, e.g.\n`your-tenant.cidaas.de` or `your-tenant.cidaas.eu`). Full docs: https://docs.cidaas.com\n\nMerged by teapot-catalog from the per-service OpenAPI files published on docs.cidaas.com. These are cidaas's documentation, redistributed for convenience and removed on request.",
+          "contact": {
+            "name": "cidaas",
+            "url": "https://www.cidaas.com/contact"
+          },
+          "license": {
+            "name": "Proprietary License",
+            "url": "https://www.cidaas.com/terms-of-use/"
+          },
+          "x-logo": {
+            "url": "https://www.cidaas.com/wp-content/uploads/2020/06/cidaas-logo.svg"
+          },
+          "version": "latest",
+          "x-providerName": "cidaas.com",
+          "x-apisguru-categories": [
+            "security"
+          ],
+          "x-origin": [
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/authentication.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/wellknown.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/users.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/user-setup.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/groupNroles.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/group-mgmt.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/verification.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/verification-options.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/password-management.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/consent-management.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/identity-provider.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/hpgroup.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/notifications.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/localization.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/fieldSettings.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/public-service.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/activitystreams.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/reports.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/webhooks.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/scim-v2.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/user-scheduling.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/user-migration.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/deviceBoundLogout.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/device-categories.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/fds.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/guest-login.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/pass.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/trusted-issuers.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/app-settings.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/v4/app-configuration.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/v4/app-management-policies.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/v4/dcr-policy.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/v4/dynamic-client-registration.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/v4/initial-access-tokens.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/ouauthtemplates-mgmt.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/policy-management.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/policy-decision.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/rebac.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/recertification.yaml"
+            },
+            {
+              "format": "openapi",
+              "version": "3.2.0",
+              "url": "https://docs.cidaas.com/reference/id-validation-srv.yaml"
+            }
+          ]
+        },
+        "externalDocs": {
+          "description": "cidaas developer documentation",
+          "url": "https://docs.cidaas.com"
+        },
+        "updated": "2026-12-19T15:05:37.894Z",
+        "swaggerUrl": "https://raw.githubusercontent.com/sagan-dev/teapot-catalog/main/v2/specs/cidaas.com/latest/openapi.json",
+        "swaggerYamlUrl": "https://raw.githubusercontent.com/sagan-dev/teapot-catalog/main/v2/specs/cidaas.com/latest/openapi.yaml",
+        "openapiVer": "3.2.0"
+      }
+    }
+  }
+}

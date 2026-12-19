@@ -1,0 +1,98 @@
+# cidaas (Widas ID GmbH): Customer Identity & Access Management.
+#
+# docs.cidaas.com publishes one OpenAPI file per service (the "Downloads" page of the
+# API docs) but no single description of the whole API. This recipe merges them.
+#
+# NOTE: these specs are cidaas's own documentation. Their docs carry no license
+# statement (a few of the files name "Proprietary License" with cidaas's terms of use).
+# They are redistributed here only for convenience, unchanged apart from the merge, and
+# will be removed on request.
+
+# Key in v2/list.json: the provider's domain, as on APIs.guru.
+key: cidaas.com
+# More keys for the same spec: tenants are served from <tenant>.cidaas.de and
+# <tenant>.cidaas.eu, and clients look APIs up by the host they talk to.
+aliases: [cidaas.de, cidaas.eu]
+# The version key in list.json (the sources follow cidaas's latest docs).
+version: latest
+
+homepage: https://www.cidaas.com
+categories: [security]
+
+info:
+  title: cidaas API
+  description: |
+    The public APIs of cidaas, the Cloud Customer Identity & Access Management platform:
+    authentication and OAuth2/OpenID Connect, users, groups and roles, verification and
+    MFA, consent, apps, hosted pages, webhooks, policies and more.
+
+    Every service is called on your cidaas instance (`https://{host}`, e.g.
+    `your-tenant.cidaas.de` or `your-tenant.cidaas.eu`). Full docs: https://docs.cidaas.com
+  contact:
+    name: cidaas
+    url: https://www.cidaas.com/contact
+  license:
+    name: Proprietary License
+    url: https://www.cidaas.com/terms-of-use/
+  x-logo:
+    url: https://www.cidaas.com/wp-content/uploads/2020/06/cidaas-logo.svg
+
+externalDocs:
+  description: cidaas developer documentation
+  url: https://docs.cidaas.com
+
+notice: >-
+  Merged by teapot-catalog from the per-service OpenAPI files published on docs.cidaas.com.
+  These are cidaas's documentation, redistributed for convenience and removed on request.
+
+# Text replaced in the output: an example in the notifications spec carries a real-looking
+# Twilio account SID, which secret scanners (rightly) flag.
+replace:
+  - pattern: 'AC[0-9a-f]{32}'
+    with: ACxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+# Fetched in this order. Where two files describe the same path and method, the first wins
+# (the build prints a warning). Components that clash get the file's name as a prefix.
+sources:
+  base: https://docs.cidaas.com/reference/
+  files:
+    - authentication.yaml
+    - wellknown.yaml
+    - users.yaml
+    - user-setup.yaml
+    - groupNroles.yaml
+    - group-mgmt.yaml
+    - verification.yaml
+    - verification-options.yaml
+    - password-management.yaml
+    - consent-management.yaml
+    - identity-provider.yaml
+    - hpgroup.yaml
+    - notifications.yaml
+    - localization.yaml
+    - fieldSettings.yaml
+    - public-service.yaml
+    - activitystreams.yaml
+    - reports.yaml
+    - webhooks.yaml
+    - scim-v2.yaml
+    - user-scheduling.yaml
+    - user-migration.yaml
+    - deviceBoundLogout.yaml
+    - device-categories.yaml
+    - fds.yaml
+    - guest-login.yaml
+    - pass.yaml
+    - trusted-issuers.yaml
+    - app-settings.yaml
+    - v4/app-configuration.yaml
+    - v4/app-management-policies.yaml
+    - v4/dcr-policy.yaml
+    - v4/dynamic-client-registration.yaml
+    - v4/initial-access-tokens.yaml
+    - ouauthtemplates-mgmt.yaml
+    - policy-management.yaml
+    - policy-decision.yaml
+    - rebac.yaml
+    - recertification.yaml
+    - id-validation-srv.yaml
